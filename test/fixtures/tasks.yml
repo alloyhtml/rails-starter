@@ -1,0 +1,7 @@
+open_one:
+  title: Open the menu on this row
+open_two:
+  title: Add a task with the New task button
+done_one:
+  title: Read the Alloy CSS docs
+  done: true
