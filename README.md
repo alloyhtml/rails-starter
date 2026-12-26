@@ -4,6 +4,8 @@ A small task list in Rails 8, styled with [Alloy CSS](https://alloyhtml.com).
 
 There's no JavaScript and no build step: no importmap, no Stimulus, no Tailwind. The "New task" dialog is a `<dialog>`, each row's menu is a popover, and every action is a plain form with Rails' authenticity token, so it all works with JavaScript turned off. Turbo works with it too if you add it later.
 
+A walkthrough of what's in here: [alloyhtml.com/articles/rails-css-without-build](https://alloyhtml.com/articles/rails-css-without-build/).
+
 ## Run it
 
 ```
